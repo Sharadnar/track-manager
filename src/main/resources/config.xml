@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Simulated tracks around Huntsville, AL. Heading is degrees from true north; speed is m/s. -->
+<trackManager updateIntervalMs="500" staleAfterSeconds="10">
+  <track id="T-001" lat="34.7304" lon="-86.5861" alt="3000" heading="90"  speed="120"/>
+  <track id="T-002" lat="34.6500" lon="-86.7700" alt="1500" heading="45"  speed="80"/>
+  <track id="T-003" lat="34.8000" lon="-86.5000" alt="9000" heading="225" speed="230"/>
+</trackManager>
